@@ -15,5 +15,6 @@ student.passed = false;
 // Add new key
 student.subject = "Math";
 
+
 // Output the whole object
 console.log(student);

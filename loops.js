@@ -1,5 +1,5 @@
 let i = 1;
-while (i <= 5) {
+while (i <= 10) {
   console.log("Count using while loop is: " + i);
   i++;
 }
@@ -28,3 +28,12 @@ for (let key in person) { //in used  to loop over object property names (keys).
   console.log(key + ": " + person[key]);
 }
 
+//for loop and while is entry controlled loop 
+
+
+
+for(let k=1;k<=10;k++){
+  if((k%2==0)&&(k%5==0)){
+       console.log(k) 
+  }
+}
