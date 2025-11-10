@@ -11,7 +11,7 @@ let required = true //Boolean Data type
 console.log(typeof(required));
 const dob=1996
 console.log()
-let c = a+b 
+let c = a+b     
 console.log(c);
 console.log(typeof(c));     
 console.log("Exited")

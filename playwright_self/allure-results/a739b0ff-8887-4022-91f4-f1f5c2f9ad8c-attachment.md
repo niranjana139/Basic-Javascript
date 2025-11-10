@@ -1,0 +1,92 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e13] [cursor=pointer]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e22] [cursor=pointer]:
+          - generic [ref=e23] [cursor=pointer]:
+            - img [ref=e25] [cursor=pointer]
+            - text: Elements
+          - img [ref=e30] [cursor=pointer]
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37] [cursor=pointer]:
+            - img [ref=e39] [cursor=pointer]
+            - text: Forms
+          - img [ref=e45] [cursor=pointer]
+        - generic [ref=e49]:
+          - generic [ref=e51] [cursor=pointer]:
+            - generic [ref=e52] [cursor=pointer]:
+              - img [ref=e54] [cursor=pointer]
+              - text: Alerts, Frame & Windows
+            - img [ref=e59] [cursor=pointer]
+          - list [ref=e64]:
+            - listitem [ref=e65] [cursor=pointer]:
+              - img [ref=e66] [cursor=pointer]
+              - generic [ref=e68] [cursor=pointer]: Browser Windows
+            - listitem [ref=e69] [cursor=pointer]:
+              - img [ref=e70] [cursor=pointer]
+              - generic [ref=e72] [cursor=pointer]: Alerts
+            - listitem [ref=e73] [cursor=pointer]:
+              - img [ref=e74] [cursor=pointer]
+              - generic [ref=e76] [cursor=pointer]: Frames
+            - listitem [ref=e77] [cursor=pointer]:
+              - img [ref=e78] [cursor=pointer]
+              - generic [ref=e80] [cursor=pointer]: Nested Frames
+            - listitem [ref=e81] [cursor=pointer]:
+              - img [ref=e82] [cursor=pointer]
+              - generic [ref=e84] [cursor=pointer]: Modal Dialogs
+        - generic [ref=e87] [cursor=pointer]:
+          - generic [ref=e88] [cursor=pointer]:
+            - img [ref=e90] [cursor=pointer]
+            - text: Widgets
+          - img [ref=e95] [cursor=pointer]
+        - generic [ref=e101] [cursor=pointer]:
+          - generic [ref=e102] [cursor=pointer]:
+            - img [ref=e104] [cursor=pointer]
+            - text: Interactions
+          - img [ref=e109] [cursor=pointer]
+        - generic [ref=e115] [cursor=pointer]:
+          - generic [ref=e116] [cursor=pointer]:
+            - img [ref=e118] [cursor=pointer]
+            - text: Book Store Application
+          - img [ref=e123] [cursor=pointer]
+      - generic [ref=e127]:
+        - generic [ref=e128]:
+          - heading "Frames" [level=1] [ref=e129]
+          - generic [ref=e130]: Sample Iframe page There are 2 Iframes in this page. Use browser inspecter or firebug to check out the HTML source. In total you can switch between the parent frame, which is this window, and the two frames below
+          - iframe [ref=e132]:
+            - heading "This is a sample page" [level=1] [ref=f2e2]
+          - iframe [ref=e134]:
+            - heading "This is a sample page" [level=1] [ref=f3e2]
+        - iframe [ref=e138]:
+          
+      - generic [ref=e143]:
+        - img "Build PlayWright tests with AI" [ref=e145] [cursor=pointer]
+        - iframe [ref=e148]:
+          - generic [ref=f5e7] [cursor=pointer]:
+            - link [ref=f5e8] [cursor=pointer]:
+              - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/15?h=qGWeRD-WCFCwLkoSsxNkM7CzOoCDJVmZTH4u4krScftX6gK2TxsOLwwLoJDkdi8d72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrcc4tLGrjFXWSjeF-v8O0p1&rid=19f82ec6-ad92-11f0-87dd-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9kqM4Nul9Q1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+            - generic [ref=f5e9] [cursor=pointer]:
+              - link [ref=f5e11] [cursor=pointer]:
+                - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/15?h=qGWeRD-WCFCwLkoSsxNkM7CzOoCDJVmZTH4u4krScftX6gK2TxsOLwwLoJDkdi8d72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrcc4tLGrjFXWSjeF-v8O0p1&rid=19f82ec6-ad92-11f0-87dd-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9kqM4Nul9Q1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+              - generic [ref=f5e14] [cursor=pointer]:
+                - link "EqualsTwo Anti Stretch Mark Oil" [ref=f5e16] [cursor=pointer]:
+                  - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/15?h=qGWeRD-WCFCwLkoSsxNkM7CzOoCDJVmZTH4u4krScftX6gK2TxsOLwwLoJDkdi8d72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrcc4tLGrjFXWSjeF-v8O0p1&rid=19f82ec6-ad92-11f0-87dd-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9kqM4Nul9Q1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+                - link "Amazon" [ref=f5e18] [cursor=pointer]:
+                  - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/15?h=qGWeRD-WCFCwLkoSsxNkM7CzOoCDJVmZTH4u4krScftX6gK2TxsOLwwLoJDkdi8d72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrcc4tLGrjFXWSjeF-v8O0p1&rid=19f82ec6-ad92-11f0-87dd-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9kqM4Nul9Q1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+                - link [ref=f5e19] [cursor=pointer]:
+                  - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/15?h=qGWeRD-WCFCwLkoSsxNkM7CzOoCDJVmZTH4u4krScftX6gK2TxsOLwwLoJDkdi8d72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrcc4tLGrjFXWSjeF-v8O0p1&rid=19f82ec6-ad92-11f0-87dd-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9kqM4Nul9Q1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+                  - img [ref=f5e20] [cursor=pointer]
+    - contentinfo [ref=e149]:
+      - generic [ref=e150]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```

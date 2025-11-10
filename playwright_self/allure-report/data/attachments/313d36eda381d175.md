@@ -1,0 +1,112 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      - generic [ref=f1e2]:
+        - link "Advertisement" [ref=f1e4] [cursor=pointer]:
+          - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvyriKl28us6qOehB6AyipC5pXlEglaKXwHsjX1hECBQ-0vDbhSf53mct-nEmc6NcEoCpCbWCVQVquDTZQJVIz_iTArX7J46w3AKFvekdYsmI1JEo8CGjVTmKtK825WYSaSDiJx4bEwW8yhE9Z3Dq3wHpuVad0hcpOQ2lJlOd3_AWSTacQWi1pwDDEEwmEjK8ObTpCMKSE-RqNSQn7WpK8FzRaYAkDHun5R37y6xZHPgc1a4FednbKleTSAtSrKEkv76xEJbOnJfVPZcIUaBHH7eNj5GtoCLiCzDmmw3qBQOGMe2NA5UVqWSfsxKBhYE3sO4J1WIS1_96H1W0NrAys63zMae1Kymm7dEKr2_W-l8My1yLv33_TKkw7hs3TxBZJhrByBbJt1o02FI22kKAyyQEJod4WLhDUgwUSkIr_kc9reZ6gd7rY-95mFBfxZ2q3Vj_viFUgyvtuEA5kU2zrJN_4tu7A6aJwfa9L_JlxebUFT3XvwWETzh3ZT_gLNpUPZNEytsFa6KfriRQMpv1ZTV-RqxlHd9OTOjX6j6Dt3yXk2UTiZuGtt6HVDhkVN3Tlo4E1vodWkHN-XtjZ8Zes16SOcAMZCZRe3CWrzLZlVNYZ-4rM8FLrlDtT6qD5FdXYs2UFWY99V8VL-mwELy2ydlbA3r4nz_oZOz76ziftjEDUwF731J4Xq3ecNZ5l6UdOj8tXRLRYed0y9WSIKZM3W7ozAEFzSRACT7KV5PmNDtrZ9LMLJjNLLAzAQS_EsOIgpw_BuvZ86nqLFHGh9NIGd5NPm0hSbZvPi0VFCsclW-oWLNhnl4BoddrmKO1E-VxPzCQsUnI4VDCyKohKI_PrK1vbFdkNrwJI4hJ5yn4p2oEqI5oWoSyc-8YU2WsM1RR-66zT9teu1nRkz7IHkPTb67SFHYaB9Gomy_Bfyzk1dRTRQQmHR27ZW4UMs7FuF7YXAFGuXGhE6HCBczmCJ5TW-xysBXOa1LCiggxskpgeoXVUgjKet_TfJD2sOB3_r0aONgD7mdzftwpjM-JKvSA2C3EbQTfhIt9hy5y8vy6WklxVtJfE70hgsMBtPuKIalSCygOCP_sDfyq9FsgYQPz8Qme-dfL-ZoX1WMYaV1k1UBHzPsnyylTIQuWu0p0i1aakP04mfb495llCfSBaB1_mY83rkRgLONFetuwvkpMlx9ILoJXQzteYQO6zwkb0gXj8ghLZqO3iCl-m9ABqI6_v2srhFeGhhBGD5Mhp5n2sOLkw-gnQyR8XpP5uYn5hB5OhI77YvJxfl8AHM7Pa4ztay-5xkXW13SUidJKdA7HCBp9EVc00KsEjyx07rOqBqwwPCW_thYxeoxrGfkM_r14jLM4-CJ-GdVBn-nIGGIZVrwGoc7ZiX95LlYD8Uhziifi8BztrqSXBWevdPsBCU4k0C_XXQtZttQbgKhepNK_xNhOzaJSK8FfjDwI7AKtxovYrKnLLlg_kxfVnClR1xAz9hVOwgvHvg8c3cceRAFBg-eNuXfdZCGIP9wts5l81IBUho8PKy-v5Pvy22T0vu&sai=AMfl-YRmquLy5TB0cqFvL_GQbwsnwcIqf1jEhr_DuLzWBLpUN6jyTjiR-urt1pyEPJG1_Nsa8yuQ5LfwTOVgHP8BSGjVwZVa8hvMPedPOf4L_DeYCcx6ZRtx3ACF6LRUmUmeAJXpZ3aPgx2I__NQ583JbYIy3x9x1QpHnSJrgZXDQw8QLtFjG3o5zR8RUnsQM-jOhQ2cezKWyGZeBoksmpDVDAuYDmOmYNlSpXykKYXNyaobB8HcO0NEfuRKbtYEkDW3oBhg1C1XeBthgtV5xWtngafEkmTqgMVkzouAO0LHbP213ocDPnoSm2XGZ-4jvE6bNw6FLwyMw5keRAS_7_aezoDKOPKBGxI9Dp36axis6ozaTXj-7-b38l1MWJIfA6CvT0ty3NZ5nQ-_ALOxF0_BLxjNTWNndAflLpfe8qXHV5HiTKUWeVjMWUX30908-MRTslcx5ra6c41Rn7TN58hDcrBqfG3OP_pOqTR0ckk3JF4qrtyniIkMbeS4USQFGgwC_WS0SMqthF0zu6dXcW4wrhURcwx7S0qCRwgTfrEV4Sa3GODY0_LOZ6g2kYfQGiSAes_G_S_R1d49G9-C-0uUEF3EATeijFnK3w9KHupa7iMm-0l7bxad9uwL_JNihGO1h9q8H5B-ba4cQTkvM-8096nMgzrKHZFiz8_zgSiucxCQaBQn&sig=Cg0ArKJSzDBkX79LJ3pb&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.visitdubai.com/en/dubai-ready-for-a-surprise%3Futm_source%3Dprogrammatic%26utm_medium%3Ddisplay%26utm_campaign%3Dseasonalaonapac%26utm_term%3Dind-en_indiabrandambassador%26utm_content%3Dconsideration_banner728x90_OPXInmarketAll%26dclid%3D%25edclid!%26gad_source%3D7
+          - img "Advertisement" [ref=f1e5] [cursor=pointer]
+        - generic [ref=f1e6]:
+          - generic:
+            - img [ref=f1e10] [cursor=pointer]
+            - button [ref=f1e12] [cursor=pointer]:
+              - img [ref=f1e13] [cursor=pointer]
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e13] [cursor=pointer]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e22] [cursor=pointer]:
+          - generic [ref=e23] [cursor=pointer]:
+            - img [ref=e25] [cursor=pointer]
+            - text: Elements
+          - img [ref=e30] [cursor=pointer]
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37] [cursor=pointer]:
+            - img [ref=e39] [cursor=pointer]
+            - text: Forms
+          - img [ref=e45] [cursor=pointer]
+        - generic [ref=e49]:
+          - generic [ref=e51] [cursor=pointer]:
+            - generic [ref=e52] [cursor=pointer]:
+              - img [ref=e54] [cursor=pointer]
+              - text: Alerts, Frame & Windows
+            - img [ref=e59] [cursor=pointer]
+          - list [ref=e64]:
+            - listitem [ref=e65] [cursor=pointer]:
+              - img [ref=e66] [cursor=pointer]
+              - generic [ref=e68] [cursor=pointer]: Browser Windows
+            - listitem [ref=e69] [cursor=pointer]:
+              - img [ref=e70] [cursor=pointer]
+              - generic [ref=e72] [cursor=pointer]: Alerts
+            - listitem [ref=e73] [cursor=pointer]:
+              - img [ref=e74] [cursor=pointer]
+              - generic [ref=e76] [cursor=pointer]: Frames
+            - listitem [ref=e77] [cursor=pointer]:
+              - img [ref=e78] [cursor=pointer]
+              - generic [ref=e80] [cursor=pointer]: Nested Frames
+            - listitem [ref=e81] [cursor=pointer]:
+              - img [ref=e82] [cursor=pointer]
+              - generic [ref=e84] [cursor=pointer]: Modal Dialogs
+        - generic [ref=e87] [cursor=pointer]:
+          - generic [ref=e88] [cursor=pointer]:
+            - img [ref=e90] [cursor=pointer]
+            - text: Widgets
+          - img [ref=e95] [cursor=pointer]
+        - generic [ref=e101] [cursor=pointer]:
+          - generic [ref=e102] [cursor=pointer]:
+            - img [ref=e104] [cursor=pointer]
+            - text: Interactions
+          - img [ref=e109] [cursor=pointer]
+        - generic [ref=e115] [cursor=pointer]:
+          - generic [ref=e116] [cursor=pointer]:
+            - img [ref=e118] [cursor=pointer]
+            - text: Book Store Application
+          - img [ref=e123] [cursor=pointer]
+      - generic [ref=e127]:
+        - iframe [ref=e130]:
+          
+        - generic [ref=e131]:
+          - heading "Frames" [level=1] [ref=e132]
+          - generic [ref=e133]: Sample Iframe page There are 2 Iframes in this page. Use browser inspecter or firebug to check out the HTML source. In total you can switch between the parent frame, which is this window, and the two frames below
+          - iframe [ref=e135]:
+            - heading "This is a sample page" [level=1] [ref=f3e2]
+          - iframe [ref=e137]:
+            - heading "This is a sample page" [level=1] [ref=f4e2]
+        - iframe [ref=e141]:
+          
+      - generic [ref=e146]:
+        - img "Build PlayWright tests with AI" [ref=e148] [cursor=pointer]
+        - iframe [ref=e151]:
+          - generic [ref=f6e2]:
+            - link "Advertisement" [ref=f6e4] [cursor=pointer]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsveoyju5JdCo9O2OKowFsJBeG03JJ0VStbkfuSR4egSheiyc-XAiLqbCFMpdYP71BOzwXGkproL3yhrLXiP1y2IoiUNPvltwEvnGn-M1DyNEQBZ6qQ4yigObxGBoBS7kPLfKddd8LTxrj12OVFOKhLctmWY5MF3FinFgyK-sMeB1ZeCrKA_h9ZRETYMU0xQv5pdRGHq5RbNWErOSQhA6SwOfpw3nvZpC2QwJRSQbxka6Z-5fpfc5JqL2oK0i3sFLpWOxMmMutNWKnvYGKpkCLjVVULifw4BG6qbOGxnviFMmhKBhTkakp0IJDtZCToQ6X_st4e2-1t8xLIZ_jcVORoMjEStzZe_QJWJryTDp4bFsBVBGgE2FNnu2W-GRqEdMjRaGN-zCKkHjgdBeu3MNtYM0cVSJgqYaTuxCUCDGJ8Kr-SGkx1qOkzKWEM7ivZxQyFHgmAnuLqfu0aVg9g20iQIfCJTLHpO_utz-bztQGe2zu2V6701W6AKvwbObNNxSyJ74zIaEvQWIzIh_kNj04XrNCgOuOEky2QOGQ2wEZ6llkk_ap8XT0WFNmAHGpSC4d9vIR0giIdwAWp6pFGxGlTRKFlXrVPu4IZAKJB4mzE_e_E_pO3FTVg_3CTx-dtiqSv0jiUTCkicD8XE1f25u-L2L6WkRIoYu---BXLBAz-WWrMFdSh3H49mGldhi2xDHNhhEeyUauHnRWDYaHsu62Bn2VnUuZTWyMpdQji4yKSuG3XhuysAqHOoxvRtu7IG5CCVzaQsL37BKFIWscqEf0u03T8U2MgQWdgK2hnbJ7ydLfNRZFrAWWRSs-YiOl-YlUZ9Hk5lV1nQ-mlwDxMyiISDHwg4g-yRDQpLoN8rwAPu0TdpKzVcDXZLYscq6Hk1cnlRRvKk_JOybUuI652VVMOmU7xRDcsdG1iOdA5w3KdlaV6vRR6WvFmjGK9BR__iqh9ZIuhbZ60ZGpfZN2wpPIE5hEddK2e7yh4N4rhQPmCx0HJn83miqTAHJd1_bzdu_rVfhNVIub2DYf5Ua1KE24uN1NoBP6frxrpxGUmdMEIF0_HYMezP36okMoAnWc2_5cW8lFA-BP6VWhelG7SlprJNgm8MKUAW_wwh-epHmHtYDRtjLeKhFoSSBnn-Aw0YrD3pHTujCNIg8quss2LYE6wzVvYtSJedTavzR0uFaOVrp33qWzTA5RcnYtRCDHmFhXwsST2muk3ifFU9cZM8T8MSwOgWcbrmWQowU1uBcyV1tkN-9j0EgpD64YTuSsG_frTEq1xpv1bmBx5mV92r2AUHnZmksxT1vA-eGTjfdvY7dgEh1AN2EldBF-FqQdvagOqmb8hooXMBRhO5BoemNv5ciyyaHTQSjk8fFnSf0QVzozZhAFhdgWh1FZRLAeKIfz_89gsfP738eZhdowlA0X-DNFjyDH7VZ9uZZOSBKJENxYyUgjkZD1hPD6lmeTpsdV8bCvD1cw_jnUQICFi-glMZck4GDxaOFke3xEU3BTDLWQ1x0JhL2_ICihkH1xKvy7iq7q69krkRNEdPJZEUmAoIDdvke-xmmRmm4R6NtQreyAOa3SGGHVtPJZU&sai=AMfl-YRbkTczNP8mCnGl2vHcSSt2_3DycWWTBdrSeibdEhknr8XHW2sa_IOdvQRsenrw5BrkzcZY8gSNJfSNia1ZIr-du2B37QBP1HfByaq80YUxLA320maDQhJCZCOe2ef8kl9j6ulaCTb_tJGE9rT7Hd14WWFqd1NDM64BVBIyDjbQe7LKa-7N5DsQQ6IQY_SUPBicEmcZZlSVENaAaa9bAFdYm4CLaXXQ_unkJCTvL_aYqZdhaCrPTpf-MTfOV_bDJ6nbRxArrM6FzRu4e5owC1aMAPw2YdyZzCMRhtMtjeudtfrIFAOZ94v_-IaqLkc_GJrBVjwEVV2v9uAj9VIFTDb2BF9dehJbRE5ZojBKmzduAZS_1kly9IWCW8xq86xurs-PoDwAxsXF674r14QqQhqMv4kB2aDZDGo1MXetsOlBJBUjToAv3K1Uzusq-MC7gYVoAp_Uc3EFUZS_dgXRkURNIBMpKC-GDsANLaZufdr-wjgFbcxavrzxsFDuQcHrPD6z9IES3RU-SuEnL6PXp_C4EOh4CWR2rOUsOZ2kD89MFU9Z4A1wOA41FGFV-0kuK1ysl-InrT1HgDiGzyYaqbZHqDo73vTbR5qbdthoLgQvfUallLNsOzQrxyb34fElhZ2Ct3x2fZknFYBISG8SrXZyEB29NHGr0HsfTltr-Z7nNY_R&sig=Cg0ArKJSzCvWwxUuEfEp&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.visitdubai.com/en/dubai-ready-for-a-surprise%3Futm_source%3Dprogrammatic%26utm_medium%3Ddisplay%26utm_campaign%3Dseasonalaonapac%26utm_term%3Dind-en_apacfamily%26utm_content%3Dconversion_banner300x250_OPXCADubai%26dclid%3D%25edclid!%26gad_source%3D7
+              - img "Advertisement" [ref=f6e5] [cursor=pointer]
+            - generic [ref=f6e6]:
+              - generic:
+                - img [ref=f6e10] [cursor=pointer]
+                - button [ref=f6e12] [cursor=pointer]:
+                  - img [ref=f6e13] [cursor=pointer]
+        - iframe [ref=e154]:
+          - generic [ref=f7e7] [cursor=pointer]:
+            - link [ref=f7e8] [cursor=pointer]:
+              - /url: https://clck.mgid.com/ghits/24996645/i/58092113/0/pp/1/10?h=k4WEaDlH7tV61Tbym1MK8we8QAbglimnfs4WMw_xHTm5aznmCgIjrLw4LWJHiHDm72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrdrYGBddf8mnuGV1dNSo4ka&rid=b1f86049-ad81-11f0-b7e4-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&afrd=128&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=4uS78pSnVGKR2DF_0xyQ-8txcKIxWlEa34DpQjvxBK21rzEWQZezd-64DXb6fFOmrRhl4EtiFaDQHjkYnc3fXw**
+            - generic [ref=f7e9] [cursor=pointer]:
+              - link [ref=f7e11] [cursor=pointer]:
+                - /url: https://clck.mgid.com/ghits/24996645/i/58092113/0/pp/1/10?h=k4WEaDlH7tV61Tbym1MK8we8QAbglimnfs4WMw_xHTm5aznmCgIjrLw4LWJHiHDm72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrdrYGBddf8mnuGV1dNSo4ka&rid=b1f86049-ad81-11f0-b7e4-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&afrd=128&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=4uS78pSnVGKR2DF_0xyQ-8txcKIxWlEa34DpQjvxBK21rzEWQZezd-64DXb6fFOmrRhl4EtiFaDQHjkYnc3fXw**
+              - generic [ref=f7e14] [cursor=pointer]:
+                - link "Afterthought Anti Stretch Marks" [ref=f7e16] [cursor=pointer]:
+                  - /url: https://clck.mgid.com/ghits/24996645/i/58092113/0/pp/1/10?h=k4WEaDlH7tV61Tbym1MK8we8QAbglimnfs4WMw_xHTm5aznmCgIjrLw4LWJHiHDm72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrdrYGBddf8mnuGV1dNSo4ka&rid=b1f86049-ad81-11f0-b7e4-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&afrd=128&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=4uS78pSnVGKR2DF_0xyQ-8txcKIxWlEa34DpQjvxBK21rzEWQZezd-64DXb6fFOmrRhl4EtiFaDQHjkYnc3fXw**
+                - link "Amazon" [ref=f7e18] [cursor=pointer]:
+                  - /url: https://clck.mgid.com/ghits/24996645/i/58092113/0/pp/1/10?h=k4WEaDlH7tV61Tbym1MK8we8QAbglimnfs4WMw_xHTm5aznmCgIjrLw4LWJHiHDm72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrdrYGBddf8mnuGV1dNSo4ka&rid=b1f86049-ad81-11f0-b7e4-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&afrd=128&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=4uS78pSnVGKR2DF_0xyQ-8txcKIxWlEa34DpQjvxBK21rzEWQZezd-64DXb6fFOmrRhl4EtiFaDQHjkYnc3fXw**
+                - link [ref=f7e19] [cursor=pointer]:
+                  - /url: https://clck.mgid.com/ghits/24996645/i/58092113/0/pp/1/10?h=k4WEaDlH7tV61Tbym1MK8we8QAbglimnfs4WMw_xHTm5aznmCgIjrLw4LWJHiHDm72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrdrYGBddf8mnuGV1dNSo4ka&rid=b1f86049-ad81-11f0-b7e4-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&afrd=128&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=4uS78pSnVGKR2DF_0xyQ-8txcKIxWlEa34DpQjvxBK21rzEWQZezd-64DXb6fFOmrRhl4EtiFaDQHjkYnc3fXw**
+                  - img [ref=f7e20] [cursor=pointer]
+    - contentinfo [ref=e155]:
+      - generic [ref=e156]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```

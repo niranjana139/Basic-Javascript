@@ -1,0 +1,23 @@
+{
+  "name": "playwright_js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "arrays.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/niranjana139/Basic-Javascript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/niranjana139/Basic-Javascript/issues"
+  },
+  "homepage": "https://github.com/niranjana139/Basic-Javascript#readme",
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

@@ -1,0 +1,2 @@
+Total iframes: 14
+Heading text: This is a sample page

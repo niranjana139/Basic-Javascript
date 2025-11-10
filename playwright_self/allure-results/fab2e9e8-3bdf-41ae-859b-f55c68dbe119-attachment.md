@@ -1,0 +1,106 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e13] [cursor=pointer]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e22] [cursor=pointer]:
+          - generic [ref=e23] [cursor=pointer]:
+            - img [ref=e25] [cursor=pointer]
+            - text: Elements
+          - img [ref=e30] [cursor=pointer]
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37] [cursor=pointer]:
+            - img [ref=e39] [cursor=pointer]
+            - text: Forms
+          - img [ref=e45] [cursor=pointer]
+        - generic [ref=e49]:
+          - generic [ref=e51] [cursor=pointer]:
+            - generic [ref=e52] [cursor=pointer]:
+              - img [ref=e54] [cursor=pointer]
+              - text: Alerts, Frame & Windows
+            - img [ref=e59] [cursor=pointer]
+          - list [ref=e64]:
+            - listitem [ref=e65] [cursor=pointer]:
+              - img [ref=e66] [cursor=pointer]
+              - generic [ref=e68] [cursor=pointer]: Browser Windows
+            - listitem [ref=e69] [cursor=pointer]:
+              - img [ref=e70] [cursor=pointer]
+              - generic [ref=e72] [cursor=pointer]: Alerts
+            - listitem [ref=e73] [cursor=pointer]:
+              - img [ref=e74] [cursor=pointer]
+              - generic [ref=e76] [cursor=pointer]: Frames
+            - listitem [ref=e77] [cursor=pointer]:
+              - img [ref=e78] [cursor=pointer]
+              - generic [ref=e80] [cursor=pointer]: Nested Frames
+            - listitem [ref=e81] [cursor=pointer]:
+              - img [ref=e82] [cursor=pointer]
+              - generic [ref=e84] [cursor=pointer]: Modal Dialogs
+        - generic [ref=e87] [cursor=pointer]:
+          - generic [ref=e88] [cursor=pointer]:
+            - img [ref=e90] [cursor=pointer]
+            - text: Widgets
+          - img [ref=e95] [cursor=pointer]
+        - generic [ref=e101] [cursor=pointer]:
+          - generic [ref=e102] [cursor=pointer]:
+            - img [ref=e104] [cursor=pointer]
+            - text: Interactions
+          - img [ref=e109] [cursor=pointer]
+        - generic [ref=e115] [cursor=pointer]:
+          - generic [ref=e116] [cursor=pointer]:
+            - img [ref=e118] [cursor=pointer]
+            - text: Book Store Application
+          - img [ref=e123] [cursor=pointer]
+      - generic [ref=e127]:
+        - iframe [ref=e130]:
+          - generic [ref=f2e3]:
+            - button [ref=f2e4]:
+              - img [ref=f2e5]
+            - generic [ref=f2e7]:
+              - generic [ref=f2e9]:
+                - generic [ref=f2e13]:
+                  - button "Play video" [ref=f2e17] [cursor=pointer]:
+                    - img [ref=f2e18] [cursor=pointer]
+                  - button "Unmute video" [ref=f2e23] [cursor=pointer]
+                - button "Replay" [ref=f2e30]:
+                  - img [ref=f2e32] [cursor=pointer]
+                - img [ref=f2e37]
+              - button "Learn more" [ref=f2e44] [cursor=pointer]
+        - generic [ref=e131]:
+          - heading "Frames" [level=1] [ref=e132]
+          - generic [ref=e133]: Sample Iframe page There are 2 Iframes in this page. Use browser inspecter or firebug to check out the HTML source. In total you can switch between the parent frame, which is this window, and the two frames below
+          - iframe [ref=e135]:
+            - heading "This is a sample page" [level=1] [ref=f3e2]
+          - iframe [ref=e137]:
+            - heading "This is a sample page" [level=1] [ref=f4e2]
+        - iframe [ref=e141]:
+          
+      - generic [ref=e146]:
+        - img "Build PlayWright tests with AI" [ref=e148] [cursor=pointer]
+        - iframe [ref=e151]:
+          - generic [ref=f6e7] [cursor=pointer]:
+            - link [ref=f6e8] [cursor=pointer]:
+              - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/10?h=CVUmFZ3-a5ClWPaNbYpc8LCzOoCDJVmZTH4u4krScftY0DLCZ6GGdwcLET-kij3-72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrf0RDGttpBz8P8PscAd6C-0&rid=c4ef08c1-ad91-11f0-ac11-c4cbe1e8d8dc&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9k32zg65kO1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+            - generic [ref=f6e9] [cursor=pointer]:
+              - link [ref=f6e11] [cursor=pointer]:
+                - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/10?h=CVUmFZ3-a5ClWPaNbYpc8LCzOoCDJVmZTH4u4krScftY0DLCZ6GGdwcLET-kij3-72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrf0RDGttpBz8P8PscAd6C-0&rid=c4ef08c1-ad91-11f0-ac11-c4cbe1e8d8dc&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9k32zg65kO1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+              - generic [ref=f6e14] [cursor=pointer]:
+                - link "EqualsTwo Anti Stretch Mark Oil" [ref=f6e16] [cursor=pointer]:
+                  - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/10?h=CVUmFZ3-a5ClWPaNbYpc8LCzOoCDJVmZTH4u4krScftY0DLCZ6GGdwcLET-kij3-72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrf0RDGttpBz8P8PscAd6C-0&rid=c4ef08c1-ad91-11f0-ac11-c4cbe1e8d8dc&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9k32zg65kO1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+                - link "Amazon" [ref=f6e18] [cursor=pointer]:
+                  - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/10?h=CVUmFZ3-a5ClWPaNbYpc8LCzOoCDJVmZTH4u4krScftY0DLCZ6GGdwcLET-kij3-72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrf0RDGttpBz8P8PscAd6C-0&rid=c4ef08c1-ad91-11f0-ac11-c4cbe1e8d8dc&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9k32zg65kO1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+                - link [ref=f6e19] [cursor=pointer]:
+                  - /url: https://clck.mgid.com/ghits/24996712/i/58092113/0/pp/1/10?h=CVUmFZ3-a5ClWPaNbYpc8LCzOoCDJVmZTH4u4krScftY0DLCZ6GGdwcLET-kij3-72cQQnHcrWSUmw5sIq0zuFauIqe7tdHzi2DN_yguBrf0RDGttpBz8P8PscAd6C-0&rid=c4ef08c1-ad91-11f0-ac11-c4cbe1e8d8dc&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=p9k32zg65kO1&st=330&mp4=1&h2=9kHXu-Dp5Q0tLTl-ir_0pjotcHMnYqNGVwm8XjpUrIS1rzEWQZezd-64DXb6fFOmaC4sYErjjXegueKYsE5OBg**
+                  - img [ref=f6e20] [cursor=pointer]
+    - contentinfo [ref=e152]:
+      - generic [ref=e153]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```
